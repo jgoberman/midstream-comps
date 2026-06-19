@@ -1,0 +1,23 @@
+peers:
+  - TRGP
+  - ENB
+  - ET
+  - WMB
+  - OKE
+  - KMI
+  - MPLX
+  - PAA
+  - LNG
+  - EPD
+
+value_weights:
+  ev_ebitda: 1.0
+  p_fcf: 1.0
+  fcf_yield: 1.0
+  div_yield: 1.0
+
+credit_weights:
+  net_debt_ebitda: 1.0
+  coverage: 1.0
+
+cache_ttl_hours: 24
